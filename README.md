@@ -10,16 +10,16 @@ Sistema de base de datos para gestionar la información del Metropolitano de Lim
 
 | Volumen | Registros | Archivo Python |
 |---------|-----------|----------------|
-| 1K | ~4,000 | `generar_datos_1k.py` |
-| 10K | ~20,000 | `generar_datos_10k.py` |
-| 100K | ~90,000 | `generar_datos_100k.py` |
-| 1M | ~1,000,000 | `generar_datos_1m.py` |
+| 1K | ~3,790 | `python/generar_datos_1k.py` |
+| 10K | ~18,950 | `python/generar_datos_10k.py` |
+| 100K | ~88,500 | `python/generar_datos_100k.py` |
+| 1M | ~885,000 | `python/generar_datos_1m.py` |
 
 ## 🚀 Instalación
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/grupo6/metropolitano-bd.git
+git clone https://github.com/tu-usuario/metropolitano-bd.git
 cd metropolitano-bd
 
 # 2. Crear entorno virtual
